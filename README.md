@@ -8,7 +8,7 @@ Developer from the Philippines 🇵🇭
 
 I enjoy figuring out how software works under the hood — then turning that understanding into something useful.
 
-[![GitHub](https://img.shields.io/badge/GitHub- Shanbase-181717?style=flat-square&logo=github)](https://github.com/shanbase)
+[![GitHub](https://img.shields.io/badge/GitHub-Shanbase-181717?style=flat-square&logo=github)](https://github.com/shanbase)
 
 </div>
 
