@@ -41,12 +41,7 @@ I also enjoy building for the web, experimenting with different programming lang
 A few interests that keep life interesting:
 
 - 🏎️ **Formula 1** — Red Bull Racing and Max Verstappen.
-- ♟️ **Chess** — blitz games, tactical ideas, and the occasional questionable gambit.
 - 🎧 **Music** — Green Day, Nirvana, Guns N' Roses, Linkin Park, Bryan Adams, Billy Joel, Laufey, and plenty more.
-
-### A little philosophy
-
-I value readable code, thoughtful engineering, and doing things properly. I'd rather understand a problem than blindly copy a solution — and I'd rather build something maintainable than rush out something that only works once.
 
 ---
 
