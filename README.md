@@ -36,13 +36,6 @@ I also enjoy building for the web, experimenting with different programming lang
 - **Java development** — especially the Java ecosystem and server-side applications.
 - **Open source** — reading other people's code, improving things, and learning from the community.
 
-### Outside the terminal
-
-A few interests that keep life interesting:
-
-- 🏎️ **Formula 1** — Red Bull Racing and Max Verstappen.
-- 🎧 **Music** — Green Day, Nirvana, Guns N' Roses, Linkin Park, Bryan Adams, Billy Joel, Laufey, and plenty more.
-
 ---
 
 <div align="center">
