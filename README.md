@@ -60,7 +60,6 @@ I value maintainable code, thoughtful architecture, and practical solutions over
 
 ## 04 / SELECTED WORK
 
-- **[Veyra](https://github.com/shanbase/Veyra)** — A communication platform built around modern web technologies and backend infrastructure.
 - **VaultSync** — A Minecraft plugin for synchronizing player inventories across servers.
 
 ---
