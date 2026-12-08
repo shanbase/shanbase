@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # SHAN
 
@@ -6,68 +6,74 @@
 
 **Curiosity, compiled.**
 
-Building software, exploring systems, and understanding the engineering behind them.
+Building software, exploring systems, and learning how things work under the hood.
 
 [GitHub](https://github.com/shanbase) · [Repositories](https://github.com/shanbase?tab=repositories)
 
-Philippines 🇵🇭
+Philippines
 
-\</div>
+</div>
 
 ---
 
-## 01 / PROFILE
+## Profile
 
-I'm a software developer interested in building reliable software and understanding the systems behind it.
+I'm a software developer with an interest in backend engineering, web development, database systems, and infrastructure.
 
-My interests span backend engineering, web development, database architecture, and infrastructure. I enjoy working across the stack, experimenting with different technologies, and turning ideas into practical, maintainable solutions.
+I enjoy understanding how software works beyond the interface — from application architecture and data flow to performance, reliability, and deployment. I value practical solutions, maintainable code, and engineering decisions made with purpose.
 
-I value clean architecture, performance, reliability, and thoughtful engineering decisions.
-
-## 02 / TECHNOLOGIES
+## Technologies
 
 **Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,js,ts,python,rust,cpp,go&theme=dark](https://skillicons.dev/icons?i=java,js,ts,python,rust,cpp,go\&theme=dark)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,rust,cpp,go&theme=dark" alt="Java, JavaScript, TypeScript, Python, Rust, C++, and Go" />
+</p>
 
 **Web Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=vite,react,nextjs,html,css&theme=dark](https://skillicons.dev/icons?i=vite,react,nextjs,html,css\&theme=dark)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=vite,react,nextjs,html,css&theme=dark" alt="Vite, React, Next.js, HTML, and CSS" />
+</p>
 
 **Backend & Databases**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,redis&theme=dark](https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,redis\&theme=dark)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,redis&theme=dark" alt="Node.js, Express, PostgreSQL, MySQL, and Redis" />
+</p>
 
 **Tools & Environment**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,docker,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,linux,docker,vscode\&theme=dark)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode&theme=dark" alt="Git, GitHub, Linux, Docker, and Visual Studio Code" />
+</p>
 
-## 03 / ENGINEERING INTERESTS
+## Engineering Interests
 
-| Area                    | Focus                                                         |
-| :---------------------- | :------------------------------------------------------------ |
-| **Backend Engineering** | API design, server-side systems, and application architecture |
-| **Web Development**     | Modern interfaces and full-stack applications                 |
-| **Database Systems**    | Data modeling, replication, caching, and query optimization   |
-| **Infrastructure**      | Linux, networking, deployment, and self-hosted systems        |
-| **Open Source**         | Software development, maintenance, and collaboration          |
+| Area | Focus |
+| :--- | :--- |
+| Backend Engineering | API design, server-side systems, and application architecture |
+| Database Systems | Data modeling, replication, caching, and query optimization |
+| Infrastructure | Linux, networking, deployment, and self-hosted systems |
+| Web Development | Modern interfaces and full-stack applications |
+| Open Source | Building, maintaining, and contributing to software |
 
-## 04 / SELECTED PROJECTS
+## Selected Projects
 
 ### [Veyra](https://github.com/shanbase/Veyra)
 
-A real-time communication platform focused on performance, reliability, and scalable infrastructure.
+A real-time communication platform built with a focus on performance, reliability, and dependable infrastructure.
 
 ### [VaultSync](https://github.com/shanbase/VaultSync)
 
-A Minecraft server plugin for synchronizing player inventories across multiple servers, powered by database integration.
+An open-source Minecraft plugin that synchronizes player inventories across servers using database integration.
 
 ---
 
-\<div align="center">
+<div align="center">
 
 **STILL LEARNING. STILL BUILDING.**
 
-\<sub>© Shan\</sub>
+<sub>© Shan</sub>
 
-\</div>
+</div>
